@@ -10,6 +10,6 @@ Ammunition items are defined in `Ammunition.lua` and provide additional fields f
 <!-- TODO: DESCRIPTION -->
 - `customSpeed` = { speed = 35 }
 - `customSpeed` = { speed = 12, increase = 1, final = 35 }
-- `spreadsOnShed` = { pellets = 6 },
-- `customSpried`  = { sprite = "12_gauge" }
-- `explosied` = { blastRadius = 5 },
+- `spreadsOnShot` = { pellets = 6 },
+- `customSprite`  = { sprite = "12_gauge" }
+- `explosive` = { blastRadius = 5 },
