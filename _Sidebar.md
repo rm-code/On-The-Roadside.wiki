@@ -3,7 +3,7 @@
     * [Items](items)
         * [Ammunition](ammunition)
         * [Armor](armor)
-        * [Container](container)
+        * [Containers](containers)
         * [Miscellaneous](miscellaneous)
         * [Weapon](weapon)
     * [Tiles](tiles)
