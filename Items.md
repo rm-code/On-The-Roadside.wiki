@@ -10,7 +10,7 @@ The following fields are available to all [item types](#item-types).
 | `equippable` | Determines wether creatures can equip this item.
 | `stackable` | Determines wether the item is stackable in the inventory.
 | `permanent` | Determines wether an item can be removed from an equipment slot.
-| `tags` | A list of tags for this item. (optional)
+| [`tags`](#tags) | A list of tags for this item. (optional)
 
 ## Item Types
 
@@ -19,3 +19,8 @@ The following fields are available to all [item types](#item-types).
 - `Container`
 - `Miscellaneous`
 - `Weapon`
+
+## Tags
+
+- `creature` Marks this item as usable for non-humanoid creatures.
+- `humanoid` Marks this item as usable for humanoid creatures.
