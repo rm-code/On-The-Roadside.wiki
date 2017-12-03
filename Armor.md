@@ -2,7 +2,7 @@ Armor items are defined in `Armor.lua` and provide additional fields for the ite
 
 | Field | Description
 |---   |---
-| [`subType`](#sub-types) | The damage type the ammunition deals on impact.
+| [`subType`](#sub-types) | The subtype to use for this armor item.
 | [`armor`](#armor) | Determines the damage reduction and coverage of an armor item.
 
 ## Sub Types

@@ -2,11 +2,11 @@ Weapon items are defined in `Melee.lua`, `Ranged.lua` and `Thrown.lua` and provi
 
 | Field | Description
 |---   |---
-| [`subType`](#sub-types) | The damage type the ammunition deals on impact.
+| [`subType`](#sub-types) | The subtype to use for this weapon.
 
 ## Sub Types
 
-Sub types are used to further specify armor items and are used to determine which equipment slots they fit in.
+Sub types are used to further specify a weapon item.
 
 - `Melee`
 - `Ranged`
