@@ -3,6 +3,6 @@
     - [Armor](armor)
     - [Containers](containers)
     - [Miscellaneous](miscellaneous)
-    - [Weapon](weapon)
+    - [Weapons](weapons)
 - [Tiles](tiles)
 - [World Objects](world-objects)
