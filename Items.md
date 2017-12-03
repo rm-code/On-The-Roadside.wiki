@@ -1,3 +1,5 @@
+The following fields are available to all [item types](#item-types).
+
 | Field | Description
 |---   |---
 | `id` | A unique ID to identify the item. Must be one continuous word. Underscores should be used if necessary.
@@ -8,6 +10,7 @@
 | `equippable` | Determines wether creatures can equip this item.
 | `stackable` | Determines wether the item is stackable in the inventory.
 | `permanent` | Determines wether an item can be removed from an equipment slot.
+| `tags` | A list of tags for this item. (optional)
 
 ## Item Types
 
