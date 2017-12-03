@@ -14,8 +14,8 @@
 | `blocksPathfinding` | Determines wether the world object is ignored by the pathfinder.                                                                                                      |                |
 | `drops`             | The drops table determines which items are created based when the world object is destroyed.                                                                          | `destructible` |
 | `debrisID`          | The replacement world object to spawn in case this world object is destroyed.                                                                                         | `destructible` |
-| `group`             | Determines which group this world object belongs to. This value can be used to create tiles whose sprites connect to each other (See #connection-groups).             |                |
-| `connections`       | Determines which groups this world object connects to.                                                                                                                |                |
+| `group`             | Determines which group this world object belongs to. This value can be used to create tiles whose sprites connect to each other. [(Values)](#connection-groups)       |                |
+| `connections`       | Determines which groups this world object connects to. [(Values)](#connection-groups)                                                                                 |                |
 
 ## Connection Groups
 
