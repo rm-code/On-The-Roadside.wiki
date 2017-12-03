@@ -1,0 +1,18 @@
+| Field | Description
+|---   |---
+| `id` | A unique ID to identify the item. Must be one continuous word. Underscores should be used if necessary.
+| `idDesc` | A unique ID to identify the Item's description. This will be mapped to a text object once the game loads.
+| [`itemType`](#item-types) | The item group this item belongs to.
+| `weight` | The item's weight in kilograms.
+| `volume` | The item's volume in litres.
+| `equippable` | Determines wether creatures can equip this item.
+| `stackable` | Determines wether the item is stackable in the inventory.
+| `permanent` | Determines wether an item can be removed from an equipment slot.
+
+## Item Types
+
+- `Ammunition`
+- `Armor`
+- `Container`
+- `Miscellaneous`
+- `Weapon`

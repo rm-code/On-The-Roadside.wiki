@@ -1,4 +1,5 @@
 * [Home](home)
 * [Documentation](documentation)
+    * [Items](items)
     * [Tiles](tiles)
     * [World Objects](world-objects)
