@@ -14,11 +14,11 @@ The following fields are available to all [item types](#item-types).
 
 ## Item Types
 
-- `Ammunition`
-- `Armor`
-- `Container`
-- `Miscellaneous`
-- `Weapon`
+- [`Ammunition`](ammunition)
+- [`Armor`](armor)
+- [`Container`](container)
+- [`Miscellaneous`](miscellaneous)
+- [`Weapon`](weapon)
 
 ## Tags
 

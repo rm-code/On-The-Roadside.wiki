@@ -1,3 +1,8 @@
 - [Items](items)
+    - [Ammunition](ammunition)
+    - [Armor](armor)
+    - [Container](container)
+    - [Miscellaneous](miscellaneous)
+    - [Weapon](weapon)
 - [Tiles](tiles)
 - [World Objects](world-objects)
