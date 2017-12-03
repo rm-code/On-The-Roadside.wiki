@@ -1,0 +1,4 @@
+- `bludgeoning`
+- `explosive`
+- `piercing`
+- `slashing`
