@@ -8,7 +8,7 @@ Documentation for the world objects in _On The Roadside_. World objects are used
 | `size` | Determines the size of the world object. A value of `100` means the object fully occupies the tile.
 | `hp`   | Determines the health points of the world object. | `destructible` |
 | `interactionCost` | The AP cost for interacting with the world object.
-| `energyReduction` | Determines the amount of energy reduction when a projectile passes through the world object.
+| `energyReduction` | Determines the amount of energy reduction when a projectile passes through the world object. | `destructible` |
 | `destructible` | Wether the world object is destructible.
 | `climbable` | Climbable world objects can be traversed by characters. The cost is determined by the `interactionCost`.
 | `openable` | Openable world objects can be opened by characters. This flag should be used for doors, gates and so on. The cost is determined by the `interactionCost`.
