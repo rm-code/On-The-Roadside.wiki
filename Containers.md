@@ -2,4 +2,4 @@ Container items are defined in `Containers.lua` and provide additional fields fo
 
 | Field | Description
 |---   |---
-| carryCapacity | Determines how much volume the container item adds when it is equipped.
+| `carryCapacity` | Determines how much volume the container item adds when it is equipped.
