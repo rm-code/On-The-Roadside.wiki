@@ -1,2 +1,2 @@
-- [Tile](Tile)
-- [WorldObject](WorldObject)
+- [Tiles](tiles)
+- [World Objects](worldobjects)

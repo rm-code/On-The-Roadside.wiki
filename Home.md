@@ -1,4 +1,1 @@
-## Documentation
-
-- [Tile](Tile)
-- [WorldObject](WorldObject)
+_On the Roadside_ is a turn-based strategy game in which you take control of a squad of mercenaries fighting for survival in a world shaped by unknown forces. It currently is in the very _early stages_ of development.
