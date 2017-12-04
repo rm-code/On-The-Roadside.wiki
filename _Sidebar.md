@@ -6,5 +6,8 @@
         * [Containers](containers)
         * [Miscellaneous](miscellaneous)
         * [Weapons](weapons)
+            * [Melee](melee)
+            * [Ranged](ranged)
+            * [Thrown](thrown)
     * [Tiles](tiles)
     * [World Objects](world-objects)
