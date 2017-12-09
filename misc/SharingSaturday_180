@@ -1,0 +1,17 @@
+**On The Roadside** ([Download](https://rmcode.itch.io/on-the-roadside/) | [Twitter](https://twitter.com/rm_code))
+
+Obligatory "It's saturday already!?" opening.
+
+I released version 0.11.1.1132 of OTR on itch.io. Notable changes:
+
+- All player characters now spawn with a ranged weapon and either an additional melee or some throwing weapons by default
+- Added a changelog screen so players can easily follow development
+- Removed the old base screen because I want to approach the whole base layer differently
+- Lots of bug fixes and under-the-hood work to prepare the engine for new features
+
+This week I have been working towards 0.12.0:
+
+- **Map editor**: The main focus is on building an ingame map editor which will allow me to draw prefabs for the game. I've tried out lots of different tools such as REXPaint and Tiled, but mapping in OTR has some pretty specific requirements and while I'm sure I can achieve those with an external tool I feel like the better solution in the long run is a custom editor. Simply because it makes the creation of new content much easier for me. Since yesterday evening the editor can already be used to create new prefabs, which the game can directly use in the creation of procedural maps ([video](https://video.twimg.com/tweet_video/DOT1VqkXkAAOcy8.mp4)).
+- **Settings** are now saved to the player's harddisk
+- **Keybindings** should be changeable in the options. Currently all keybindings in OTR are hardcoded into the engine, which was just the easiest way to do it ([KISS](https://en.wikipedia.org/wiki/KISS_principle) :D). But now I've reached a point in development where it creates more problems than it fixes. A problem with hardcoded keys is that players can have different keyboard layouts. For example the '+' key is easily reachable on a german keyboard, whereas on an american keyboard it's hidden behind the key combination 'shift + 0'. My biggest problem currently is how to support such key combinations, because as far as I can tell there is no trivial solution here. Obviously you only have scancodes for the actual physical keys on the keyboard, but not for the special charaters. The LÖVE framework provides a callback which will return the correct character of key combinations, but I'm not sure yet how to use that for handling input. For now I'll focus on supporting simple keys at least.
+- **Message Log**: The game is still in dire need of a message log and while I made some [progress](https://pbs.twimg.com/media/DNppg6oXcAEzo8K.jpg), I am still having troubles with the proper implementation. I got a lot of good tips of how to set up the message log in a thread here on r/roguelikedev, but I'm now stuck with another issue: how to assemble information from multiple parts of the game for one message. Let's say I want to log the result of an attack like "Karl's arm was hit for 10 points of slashing damage.", I need to access the character's name, the body part that was hit (sometimes multiple body parts or inner organs are hit), the damage value and the damage type. While each body part is of course in a way contained in the character object, I have no direct way of accessing the "whole character" from within a body part. Of course this can be solved by passing references to the parent objects to the children, but this would create a ton of coupling and to be honest I'm afraid it'll make the code unmaintainable in the future.

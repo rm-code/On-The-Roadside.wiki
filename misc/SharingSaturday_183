@@ -1,0 +1,11 @@
+**On The Roadside** ([Download](https://rmcode.itch.io/on-the-roadside/) | [Twitter](https://twitter.com/rm_code))
+
+Released a bugfix patch which brings OTR to version *0.12.2.1222*!
+
+A lot of time currently goes into updating my codebase to exclude closure-based oop, as it causes problems with LuaJIT's garbage collection. I'm trying to refactor files before I start to add any changes so it has been a rather slow week in terms of feature creation :(
+
+I decided to get rid of the map exploration aspect of the game, which means the whole map will be visible from the start of the game, but of course there's still the LOS for characters ([example](https://pbs.twimg.com/media/DPpIuZAW4AECE-B.jpg)). I've been thinking about it for a few months now and it makes sense. I know the original XCOM hid the map, but games like Laser Squad, Silent Storm and the newer XCOMs show the full map from the start. IMO this will help players to plan ahead instead of stumbling around in the dark until they find an enemy. I might play around with hiding building interiors for future updates though.
+
+There's also going to be [connected tiles](https://pbs.twimg.com/media/DP6ch1cWAAAukcl.jpg) in the next update \o/
+
+Last but not least, I've started working on the pain system :)

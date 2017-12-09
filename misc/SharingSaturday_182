@@ -1,0 +1,9 @@
+**On The Roadside** ([Download](https://rmcode.itch.io/on-the-roadside/) | [Twitter](https://twitter.com/rm_code))
+
+Released version 0.12.0.1207!
+
+This update includes the ingame editor (even though it's still pretty rough around the edges and not really meant for public consumption), which can be activated from the options menu. Thanks to the map editor it now is much easier to generate new prefabs for [the procedural generation](https://pbs.twimg.com/media/DPWnQe_WkAAP3Ho.jpg:large). Besides that the update also includes minor tweaks and bug fixes.
+
+For the next updates I want to flesh out the gameplay. Obviously the message log is still one of the big missing parts (as well as an actual ui) and it still is on top of my TODO list. The other important feature will be the addition of a pain system which allows characters to lose consciousness. At the moment characters only die when a vital organ is destroyed or if they lose enough blood. This causes situations where players empty a whole magazine into one enemy without killing him, just because they didn't hit a vital organ. With a pain mechanic shooting off an arm for example could make a character lose unconsciousness and should help making the combat feel more reasonable.
+
+Besides that, I unfortunately also have to perform major refactoring on my codebase to retire all cases of closure based oop. LuaJIT doesn't free memory for upvalue references (because they are cached) and since they are used heavily in the closure based approach memory is getting 

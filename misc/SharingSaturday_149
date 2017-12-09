@@ -1,0 +1,7 @@
+**[On The Roadside](https://rmcode.itch.io/on-the-roadside)**
+
+Most of this week's work was done under the hood in preparation for adding base gameplay to the game.
+
+The story I have in mind is that your troops are the survivors of a zone blowout and you are basically setting up "the bar" which will become the home and goto place for many of the zone's stalkers. Trading will be done to other stalkers, so when you salvage any stuff from your missions you could sell it to other stalkers in the zone. Likewise you can buy stuff from stalkers coming to the bar. You'll be able to heal your soldiers and later on (once the medical system is more advanced and balanced) I'd like to add the ability to replace lost limbs with bionics or at least prostheses.
+
+My main goal currently is to set up the game's code base so it can load the player's faction and base and pass it between the combat and the base screen. Later on there will be a (proc gen) world map from which you can pick your next target / combat mission.

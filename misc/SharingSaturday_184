@@ -1,0 +1,12 @@
+**On The Roadside** ([Download](https://rmcode.itch.io/on-the-roadside/) | [Twitter](https://twitter.com/rm_code))
+
+I just finished another major part of my refactoring with the following stats: 24 files changed, 2276 insertions(+), 2593 deletions(-). Originally the main reason for refactoring my code was an issue with memory collection caused by my closure based oop approach, but now that I switched to a metatable approach I can see a lot of other benefits it brings along. For example inheritance was a real PITA before, but now it works nicely without any ugly hacks.
+
+Ready for the next release:
+
+- [Connected tile sprites](https://pbs.twimg.com/media/DQkO1p-X4AEbK4F.jpg)
+- [Custom item sprites](https://pbs.twimg.com/media/DQOv5VfX0AE3hzW.jpg)
+
+TBD:
+
+- As mentioned in the last SS I started working on a pain system which will hopefully improve the combat "feel". The pain will be calculated by the total amount of injuries, the damage type of each injury and the damage to each body part (e.g. completely destroyed limbs will cause a lot of pain). Once a creature's pain threshold is reached it has a chance of losing consciousness. Currently you can basically shoot of a creature's arms and legs without killing it (since there are no vital organs in those body parts) ... which feels weird to say the least.

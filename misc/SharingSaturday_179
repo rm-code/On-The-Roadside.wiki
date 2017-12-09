@@ -1,0 +1,9 @@
+**On The Roadside**
+
+After a few months of not being able to work on OTR I finally got back into it a few weeks ago and managed to release version [0.10.0.1089](https://rmcode.itch.io/on-the-roadside).
+
+Some of the important changes include:
+
+* Implemented the base for procedural map generation: The game uses a parcel system which divides the map into a larger scaled grid. On this grid I can spawn placeholders which determine which type of prefab (which currently only differ by sie). Future updates will add filler objects, correct road orientation and so on ... still a lot of work to do.
+
+* I also rewrote the inventory interface completely and while it still looks more or less like the old version it is a lot less buggy and the layout is a bit more concise. This also marks the beginning of moving towards a proper UI codebase. [Video](https://video.twimg.com/tweet_video/DNLrQF7X0AIyNye.mp4)

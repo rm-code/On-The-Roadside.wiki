@@ -1,0 +1,15 @@
+**[On The Roadside](https://rmcode.itch.io/on-the-roadside)**
+
+This week has been pretty slow with University and personal life getting in the way of development.
+
+**Version 0.8.2.976**
+
+Released version *0.8.2.976* on [itch.io](https://rmcode.itch.io/on-the-roadside) which fixes a few issues with the inventory.
+
+**Unreleased Changes**
+
+- Added random name generation based on the nationality of a Stalker
+- Added a base screen that allows you to select your stalkers and exchange their equipment [(screenshot)](https://cloud.githubusercontent.com/assets/11627131/25027496/529a0214-20ad-11e7-8f1b-808d084d1f38.png)
+- Exposed all color and sprite info to the texture packs to make them more flexible
+
+I'm also slowed down by refactoring a lot of the older classes which have been written purely for the "combat" gameplay. For example my character and faction classes both required a map object to be generated properly... well hindsight is 20/20.

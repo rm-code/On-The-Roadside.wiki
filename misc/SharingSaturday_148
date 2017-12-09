@@ -1,0 +1,16 @@
+**On The Roadside**
+
+[Play it](https://rmcode.itch.io/on-the-roadside)
+
+*On The Roadside* is a turn-based strategy game in which you play a team of soldiers in a world changed by unknown forces.
+
+For the next release I changed the FOV mechanics to include a z-level simulation so that obstacles can block sight and characters can hide behind them. This also has an impact on the shooting mechanics. A character that crouches behind a low wall is harder to hit than if he was standing.
+
+* [low wall example](https://cloud.githubusercontent.com/assets/11627131/24156143/0a4be004-0e56-11e7-817f-130f6f425fae.gif)
+* [aiming over a low wall](https://cloud.githubusercontent.com/assets/11627131/24274580/75838aa0-1029-11e7-94af-068f2be08d69.gif)
+
+I implemented texture packs on Friday evening which allow the player to switch to arbitrary sized tiles:
+
+* [Texture Packs](https://cloud.githubusercontent.com/assets/11627131/24557058/a5a7a7d0-1636-11e7-83a0-d064b6391d11.gif)
+
+I'm also slowly preparing the engine for the "world map" gameplay, which will allow you to build a base, trade, heal your soldiers (in the field you can't heal destroyed organs or missing limbs) and so on. 

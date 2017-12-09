@@ -1,0 +1,6 @@
+**On The Roadside** ([Download](https://rmcode.itch.io/on-the-roadside/) | [Twitter](https://twitter.com/rm_code))
+
+This week has been all about finishing the map editor and cleaning up the code so I can merge it into my development branch. Usually I produce a feature branch with tons of intermediary commits. Once the feature is done I use git's interactive rebase to squash / fixup commits into cleaner versions. Last but not least I make sure the important parts of the code have comments (most of the time at least ^^) and then I merge it back. 
+
+- **Map Editor**: [Here is a video](https://video.twimg.com/tweet_video/DOjUoCgW4AI3BbN.mp4) of the map editor's current version. The first part of the editor is used to define a map's general layout. The colored zones mark spawn zones for prefabs. Then I switch over to the prefab editor to produce some prefabs. The prefabs of course are all just tests and therefore look pretty ugly :P
+- **Controls**: Most of the hardcoded keybindings have been replaced with commands in preparation for adding rebindable keys.
