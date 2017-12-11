@@ -7,5 +7,6 @@
         - [Melee](melee)
         - [Ranged](ranged)
         - [Thrown](thrown)
+- [Settings][settings]
 - [Tiles](tiles)
 - [World Objects](world-objects)
