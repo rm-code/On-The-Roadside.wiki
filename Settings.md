@@ -6,6 +6,12 @@ Settings are saved in a file called `settings.otr`.
 | [`general`](#general) | table | A table containing further key-value pairs for general game settings.
 | [`controls`](#controls) | table | A table containing further key-value pairs for the game's controls.
 
+## Version
+
+The version of the settings file. It must be bumped each time a change (renamed keys, changed layout, etc.) is made to the structure of the settings file. The game uses this file to determine wether to replace the settings file on the user's system.
+
+The current version of the settings file is `version = 3`.
+
 ## General
 
 | Key  | Value | Description
@@ -14,6 +20,7 @@ Settings are saved in a file called `settings.otr`.
 | locale | string | The locale to use for the translation of the game.
 | mapeditor | boolean | Wether the mapeditor is activated or not. Once active the map editor can be accessed from the main menu.
 | texturepack | string | The texturepack to use for drawing tiles, text and determining colors.
+| mousepanning | boolean | Wether mouse panning is active.
 
 ## Controls
 
@@ -39,3 +46,7 @@ The following actions are available:
 | end_turn | Ends the turn. |
 | open_inventory_screen | Opens the inventory screen. |
 | open_health_screen | Opens the health screen. |
+| pan_camera_left' | Moves the camera left. |
+| pan_camera_right' | Moves the camera right. |
+| pan_camera_up' | Moves the camera up. |
+| pan_camera_down | Moves the camera down. |
