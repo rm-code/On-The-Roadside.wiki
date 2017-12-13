@@ -2,7 +2,7 @@ Settings are saved in a file called `settings.otr`.
 
 | Key  | Value | Description
 |---   |---   |---
-| `version` | number | The version of the settings file. If the game detects an outdated settings file it will replace it with an updated one.
+| [`version`](#version) | number | The version of the settings file. If the game detects an outdated settings file it will replace it with an updated one.
 | [`general`](#general) | table | A table containing further key-value pairs for general game settings.
 | [`controls`](#controls) | table | A table containing further key-value pairs for the game's controls.
 
