@@ -46,7 +46,7 @@ The following actions are available:
 | end_turn | Ends the turn. |
 | open_inventory_screen | Opens the inventory screen. |
 | open_health_screen | Opens the health screen. |
-| pan_camera_left' | Moves the camera left. |
-| pan_camera_right' | Moves the camera right. |
-| pan_camera_up' | Moves the camera up. |
+| pan_camera_left | Moves the camera left. |
+| pan_camera_right | Moves the camera right. |
+| pan_camera_up | Moves the camera up. |
 | pan_camera_down | Moves the camera down. |
