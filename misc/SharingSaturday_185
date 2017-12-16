@@ -1,0 +1,30 @@
+**On The Roadside** ([Download](https://rmcode.itch.io/on-the-roadside/) | [Twitter](https://twitter.com/rm_code))
+
+I've got some valuable feedback over the last few weeks and I know I need to put more focus on the actual gameplay elements of OTR. It currently doesn't do a good job at giving feedback to the player. I am still working on improving the combat / health mechanics and on the message log. The latter is quite important to communicate what is happening to the player and I *really* need to get it done for the next release.
+
+I also found out, that my pathfinding algorithm doesn't work as expected. While it produces the correct path, it expands the wrong nodes and does some really weird stuff ([gif](https://video.twimg.com/tweet_video/DRHGiJQXUAABI5l.mp4))
+
+Done since last saturday:
+
+**Additions**
+
+- Added versioning for the settings file. If the game detects an outdated file, it will replace it with the updated one.
+- Added new section to the options screen which allows the reconfiguration of keybindings.
+- Added key controls for panning the camera.
+- Added option to activate mouse panning (deactivated by default).
+
+**Removals**
+
+- Removed restrictions for the pathfinding algorithm. Characters can now find a path from one side of the map to the other (but it might take a while). Performance improvements for the pathfinding are being worked on as well.
+
+**Fixes**
+
+- Fixed settings screen warning about unsaved changes even if none of the values had changed.
+- Fixed faulty offset between sections in changelog screen.
+
+**Changes**
+
+- Changed health screen to give better indication of a character's current health and status.
+- Changed controls to be saved in and loaded from the settings file instead of being hardcoded.
+- Changed pathfinding algorithm to prevent pathfinding to invalid target tiles
+- Changed threshold for dying from bleeding. A creature now dies when its blood volume reaches 50%.
