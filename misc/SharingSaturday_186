@@ -2,6 +2,6 @@
 
 I don't have much to show this weekend due to pre-christmas stress and travels, but all in all I managed to move 87 more files from a closure based oop approach to a metatable based approach (only 4 more to go \o/).
 
-I also improved the heuristic (thanks to @redblobgames) in my pathfinding module for diagonal movement which now produces much better and faster results.
+I also improved the heuristic (thanks to @redblobgames) in my pathfinding module for diagonal movement which now produces much [better and faster results](https://i.imgur.com/7KwBuoW.png).
 
 The message log implementation still gives me a headache. I'm currently trying to figure out how to assemble multiple values from different parts of my game (e.g. attacker, damage dealt to the target, applied status effects, etc.) without producing a coupled mess. Currently I'm trying out a system where I send a event to the message log telling it which type of message it should print and then all the necessary systems send their own events with the appropriate values. We'll see ... but I'd love to hear how others approach this kind of problem.
