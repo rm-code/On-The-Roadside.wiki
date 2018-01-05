@@ -1,0 +1,9 @@
+**On The Roadside** ([Download](https://rmcode.itch.io/on-the-roadside/) | [Twitter](https://twitter.com/rm_code))
+
+The system I use for OTR could certainly be improved, but it runs fine so far and therefore I didn't make any major changes to it since I started development.
+
+I'm using [Git-Flow](http://nvie.com/posts/a-successful-git-branching-model/) as my Branching-Workflow, which means I have two main branches: _master_ and _develop_. On _develop_ all changes for the next versions are committed and _master_ contains the deployed code.
+
+When I want to publish a new release I run a bash script called _prepare-release_ which expects a version parameter (major, minor, patch). This script basically updates the version for my game, creates a release branch, updates the changelog and finally creates a commit.
+
+At this point I usually do some last minute testing and once I'm ready I finish the release branch which is merged into master and also back into develop and creates a git tag. After that I boot up _publish-release_ script which takes care of packaging and publishing the game to [itch.io](https://rmcode.itch.io/on-the-roadside/). Since I'm using the [LÖVE](https://love2d.org/) I can create executables for Windows and macOS easily. For Linux users I just provide the .love file which requires them to install LÖVE manually ... simply because I have yet to find a nice way to distribute the game for all the different Linux distros.
