@@ -1,0 +1,9 @@
+**On The Roadside** ([Download](https://rmcode.itch.io/on-the-roadside/) | [Twitter](https://twitter.com/rm_code))
+
+This week has been very slow due to a lot of real life responsibilities. I started adding classes so that instead of just having humans you now get "Stalkers" and "Bandits". This system will be expanded in the next weeks, so that different classes have different stats and maybe even different AI (I can assemble new behaviors on the fly as I am behavior trees).
+
+Other than that I have wrapped up my work on the new UI and I really like [how it looks](https://pbs.twimg.com/media/DSyH8EqW0AoeHnq.jpg).
+
+I also thought a lot about my current health system and I think I am going to simplify it in one of the next releases. Currently all creatures are modelled by using graphs where each node represents a body part and edges are the connections between them. Characters would only die if they lost a lot of blood or if one of the vital organs was destroyed. While I still like the "simulation" aspect itself, I have a lot of troubles with making it fun. I've been playing lots of XCOM 2 lately and I think I might go back to an HP based system, but I want to keep status effects like blindness, broken hands and so on which could affect a creature's stats. Besides I think from a gameplay standpoint it's better to show the player "creatue x has y hp" so they can decide which weapon to attack with, or which creature to prioritize.
+
+Hopefully I have more to show next week.
