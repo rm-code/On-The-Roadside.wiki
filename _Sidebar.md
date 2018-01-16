@@ -1,4 +1,5 @@
 - [Home](home)
+- [Items](item_stats)
 - [Documentation](documentation)
     - [Items](items)
         - [Ammunition](ammunition)
