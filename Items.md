@@ -18,7 +18,7 @@ The following fields are available to all [item types](#item-types).
 - [`Armor`](armor)
 - [`Container`](container)
 - [`Miscellaneous`](miscellaneous)
-- [`Weapon`](weapon)
+- [`Weapon`](weapons)
 
 ## Tags
 
