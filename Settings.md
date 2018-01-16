@@ -10,7 +10,7 @@ Settings are saved in a file called `settings.otr`.
 
 The version of the settings file. It must be bumped each time a change (renamed keys, changed layout, etc.) is made to the structure of the settings file. The game uses this file to determine wether to replace the settings file on the user's system.
 
-The settings file is currently at version `3`.
+The settings file is currently at version `4`.
 
 ## General
 
