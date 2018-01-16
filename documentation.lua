@@ -1,4 +1,10 @@
+local AMMUNITION = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'damageType', 'effects' }
+local ARMOR = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'armor' }
+local CONTAINERS = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'carryCapacity' }
 local MISC = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags' }
+local MELEE = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'sound', 'damage', 'reloadable', 'mode' }
+local RANGED = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'sound', 'damage', 'reloadable', 'mode', 'caliber', 'magSize', 'range', 'rpm' }
+local THROWN = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'sound', 'damage', 'reloadable', 'mode', 'range', 'effects' }
 
 -- http://www.lua.org/pil/19.3.html
 local function pairsByKeys(t, f)
@@ -70,14 +76,14 @@ local function create( templatePath, textPath, header, targetFile, tags )
 end
 
 local function generate()
-    create( "../love/res/data/items/Ammunition.lua", "../love/res/text/en_EN/item_text.lua", '## Ammunition', 'item_stats.md', MISC )
-    create( "../love/res/data/items/Armor.lua", "../love/res/text/en_EN/item_text.lua", '## Armor', 'item_stats.md', MISC )
-    create( "../love/res/data/items/Containers.lua", "../love/res/text/en_EN/item_text.lua", '## Containers', 'item_stats.md', MISC )
+    create( "../love/res/data/items/Ammunition.lua", "../love/res/text/en_EN/item_text.lua", '## Ammunition', 'item_stats.md', AMMUNITION )
+    create( "../love/res/data/items/Armor.lua", "../love/res/text/en_EN/item_text.lua", '## Armor', 'item_stats.md', ARMOR )
+    create( "../love/res/data/items/Containers.lua", "../love/res/text/en_EN/item_text.lua", '## Containers', 'item_stats.md', CONTAINERS )
     create( "../love/res/data/items/Miscellaneous.lua", "../love/res/text/en_EN/item_text.lua", '## Miscellaneous', 'item_stats.md', MISC )
 
-    create( "../love/res/data/items/weapons/Melee.lua", "../love/res/text/en_EN/item_text.lua",  '## Melee Weapons', 'item_stats.md', MISC )
-    create( "../love/res/data/items/weapons/Ranged.lua", "../love/res/text/en_EN/item_text.lua", '## Ranged Weapons', 'item_stats.md', MISC )
-    create( "../love/res/data/items/weapons/Thrown.lua", "../love/res/text/en_EN/item_text.lua", '## Thrown Weapons', 'item_stats.md', MISC )
+    create( "../love/res/data/items/weapons/Melee.lua", "../love/res/text/en_EN/item_text.lua",  '## Melee Weapons', 'item_stats.md', MELEE )
+    create( "../love/res/data/items/weapons/Ranged.lua", "../love/res/text/en_EN/item_text.lua", '## Ranged Weapons', 'item_stats.md', RANGED )
+    create( "../love/res/data/items/weapons/Thrown.lua", "../love/res/text/en_EN/item_text.lua", '## Thrown Weapons', 'item_stats.md', THROWN )
 end
 
 os.remove( 'item_stats.md' )
