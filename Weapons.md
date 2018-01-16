@@ -12,6 +12,6 @@ Weapon items are defined in `Melee.lua`, `Ranged.lua` and `Thrown.lua` and provi
 
 Sub types are used to further specify a weapon item.
 
-- `Melee`
-- `Ranged`
-- `Thrown`
+- [`Melee`](melee)
+- [`Ranged`](ranged)
+- [`Thrown`](thrown)
