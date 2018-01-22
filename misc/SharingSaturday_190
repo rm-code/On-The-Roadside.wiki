@@ -1,0 +1,7 @@
+**On The Roadside** ([Download](https://rmcode.itch.io/on-the-roadside/) | [Twitter](https://twitter.com/rm_code))
+
+I completely overhauled the health system in OTR. Originally I used a graph-based system to model body parts, internal organs and the whole body of a creature in general. I was quite pleased with it, but from the start I had issues with balancing combat combat. SSince creatures only died when a vital organ was destroyed or they lost too much blood there were situations where you could dump ttwo AK-47 bursts into a creature without killing it. The new system uses HP, but still has body parts which can apply status effects to the creature when they are hit by a critical hit (e.g. hitting the head can cause a creature to go blind). This reduces randomness and makes combat more predictable. I really want to push into a direction where playing the game feels more like chess (something I really like about the newer XCOM games) and decisions matter. [Obligatory gif of dogs eating a Stalker](https://video.twimg.com/tweet_video/DT5v_IwXkAAnJqk.mp4).
+
+On top of that I updated the image font ([old](https://i.imgur.com/k1XTOdG.png), [new](https://i.imgur.com/5SwGVq9.png)). IMO it improves readability and generally just looks nicer.
+
+Got a few more weeks of university in front of me, but I hope I'll get a few more things done until next saturday :)
