@@ -10,7 +10,7 @@ Settings are saved in a file called `settings.otr`.
 
 The version of the settings file. It must be bumped each time a change (renamed keys, changed layout, etc.) is made to the structure of the settings file. The game uses this file to determine wether to replace the settings file on the user's system.
 
-The settings file is currently at version `4`.
+The settings file is currently at version `5`.
 
 ## General
 
@@ -21,6 +21,7 @@ The settings file is currently at version `4`.
 | mapeditor | boolean | Wether the mapeditor is activated or not. Once active the map editor can be accessed from the main menu.
 | texturepack | string | The texturepack to use for drawing tiles, text and determining colors.
 | mousepanning | boolean | Wether mouse panning is active.
+| invertedMessageLog | boolean | Wether the message log's flow direction should be inverted.
 
 ## Controls
 
