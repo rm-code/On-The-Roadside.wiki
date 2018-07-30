@@ -50,7 +50,7 @@ local function create( templatePath, textPath, header, targetFile, tags )
     io.write( header )
     io.write( '\n' )
 
-    local headerLine = 'name|'
+    local headerLine = '|name|'
     local separators = '|--'
 
     for _, tag in ipairs( tags ) do
@@ -64,9 +64,9 @@ local function create( templatePath, textPath, header, targetFile, tags )
     io.write( '\n' )
 
     for name, template in pairsByKeys( values ) do
-        io.write( name .. '|' )
+        io.write( '|' .. name )
         for _, tag in ipairs( tags ) do
-            io.write( format( template[tag] ) .. '|' )
+            io.write( '|' .. format( template[tag] ))
         end
         io.write( '\n' )
     end
