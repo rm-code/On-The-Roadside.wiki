@@ -1,6 +1,7 @@
 - [Home](home)
 - [Items](item_stats)
 - [Documentation](documentation)
+    - [AI](AI)
     - [Items](items)
         - [Ammunition](ammunition)
         - [Armor](armor)
