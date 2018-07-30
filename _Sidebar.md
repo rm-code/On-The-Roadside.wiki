@@ -1,5 +1,5 @@
 - [Home](home)
-- [Items](item_stats)
+- [Items](Item_Stats)
 - [Documentation](documentation)
     - [AI](AI)
     - [Items](items)

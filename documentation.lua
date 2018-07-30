@@ -6,6 +6,8 @@ local MELEE = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tag
 local RANGED = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'sound', 'damage', 'reloadable', 'mode', 'caliber', 'magSize', 'range', 'rpm' }
 local THROWN = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'sound', 'damage', 'reloadable', 'mode', 'range', 'effects' }
 
+local TARGET = 'generated/Item_Stats.md'
+
 -- http://www.lua.org/pil/19.3.html
 local function pairsByKeys(t, f)
     local a = {}
@@ -76,15 +78,15 @@ local function create( templatePath, textPath, header, targetFile, tags )
 end
 
 local function generate()
-    create( "../love/res/data/items/Ammunition.lua", "../love/res/text/en_EN/item_text.lua", '## Ammunition', 'item_stats.md', AMMUNITION )
-    create( "../love/res/data/items/Armor.lua", "../love/res/text/en_EN/item_text.lua", '## Armor', 'item_stats.md', ARMOR )
-    create( "../love/res/data/items/Containers.lua", "../love/res/text/en_EN/item_text.lua", '## Containers', 'item_stats.md', CONTAINERS )
-    create( "../love/res/data/items/Miscellaneous.lua", "../love/res/text/en_EN/item_text.lua", '## Miscellaneous', 'item_stats.md', MISC )
+    create( "../love/res/data/items/Ammunition.lua",    "../love/res/text/en_EN/item_text.lua", '## Ammunition',    TARGET, AMMUNITION )
+    create( "../love/res/data/items/Armor.lua",         "../love/res/text/en_EN/item_text.lua", '## Armor',         TARGET, ARMOR      )
+    create( "../love/res/data/items/Containers.lua",    "../love/res/text/en_EN/item_text.lua", '## Containers',    TARGET, CONTAINERS )
+    create( "../love/res/data/items/Miscellaneous.lua", "../love/res/text/en_EN/item_text.lua", '## Miscellaneous', TARGET, MISC       )
 
-    create( "../love/res/data/items/weapons/Melee.lua", "../love/res/text/en_EN/item_text.lua",  '## Melee Weapons', 'item_stats.md', MELEE )
-    create( "../love/res/data/items/weapons/Ranged.lua", "../love/res/text/en_EN/item_text.lua", '## Ranged Weapons', 'item_stats.md', RANGED )
-    create( "../love/res/data/items/weapons/Thrown.lua", "../love/res/text/en_EN/item_text.lua", '## Thrown Weapons', 'item_stats.md', THROWN )
+    create( "../love/res/data/items/weapons/Melee.lua",  "../love/res/text/en_EN/item_text.lua", '## Melee Weapons',  TARGET, MELEE  )
+    create( "../love/res/data/items/weapons/Ranged.lua", "../love/res/text/en_EN/item_text.lua", '## Ranged Weapons', TARGET, RANGED )
+    create( "../love/res/data/items/weapons/Thrown.lua", "../love/res/text/en_EN/item_text.lua", '## Thrown Weapons', TARGET, THROWN )
 end
 
-os.remove( 'item_stats.md' )
+os.remove( TARGET )
 generate()
