@@ -1,12 +1,20 @@
-local AMMUNITION = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'damageType', 'effects' }
-local ARMOR = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'armor' }
-local CONTAINERS = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'carryCapacity' }
-local MISC = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags' }
-local MELEE = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'sound', 'damage', 'reloadable', 'mode' }
-local RANGED = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'sound', 'damage', 'reloadable', 'mode', 'caliber', 'magSize', 'range', 'rpm' }
-local THROWN = { 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'sound', 'damage', 'reloadable', 'mode', 'range', 'effects' }
+-- ------------------------------------------------
+-- Constants
+-- ------------------------------------------------
+
+local AMMUNITION = { 'name', 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'damageType', 'effects' }
+local ARMOR      = { 'name', 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'armor' }
+local CONTAINERS = { 'name', 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'carryCapacity' }
+local MISC       = { 'name', 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags' }
+local MELEE      = { 'name', 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'sound', 'damage', 'reloadable', 'mode' }
+local RANGED     = { 'name', 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'sound', 'damage', 'reloadable', 'mode', 'caliber', 'magSize', 'range', 'rpm' }
+local THROWN     = { 'name', 'weight', 'volume', 'equippable', 'stackable', 'permanent', 'tags', 'subType', 'sound', 'damage', 'reloadable', 'mode', 'range', 'effects' }
 
 local TARGET = 'generated/Item_Stats.md'
+
+-- ------------------------------------------------
+-- Local Functions
+-- ------------------------------------------------
 
 -- http://www.lua.org/pil/19.3.html
 local function pairsByKeys(t, f)
@@ -23,12 +31,25 @@ local function pairsByKeys(t, f)
     return iter
 end
 
+---
+-- Properly formats the variable type to a string.
+--
 local function format( value )
     if value == nil then
         return '-'
     end
     if type( value ) == 'number' then
         return string.format( '%.1f', value )
+    end
+    if type( value ) == 'table' then
+        local str = '{'
+
+        -- Iterate over contents of the table.
+        for i, v in pairs( value ) do
+            str = string.format( "%s%s=%s, ", str, i, format( v ))
+        end
+
+        return string.sub( str, 1, #str-2 ) .. '}'
     end
     return tostring( value )
 end
@@ -43,6 +64,7 @@ local function create( templatePath, textPath, header, targetFile, tags )
     local values = {}
     for _, item in pairs( itemTemplateTable ) do
         local name = textTemplateTable.strings[item.id]
+        item.name = name
         values[name] = item
     end
 
@@ -52,11 +74,11 @@ local function create( templatePath, textPath, header, targetFile, tags )
     io.write( header )
     io.write( '\n' )
 
-    local headerLine = '|name|'
-    local separators = '|--'
+    local headerLine = ''
+    local separators = ''
 
     for _, tag in ipairs( tags ) do
-        headerLine = headerLine .. tag .. '|'
+        headerLine = headerLine .. '|' .. tag
         separators = separators .. '|--'
     end
 
@@ -65,8 +87,7 @@ local function create( templatePath, textPath, header, targetFile, tags )
     io.write( separators )
     io.write( '\n' )
 
-    for name, template in pairsByKeys( values ) do
-        io.write( '|' .. name )
+    for _, template in pairsByKeys( values ) do
         for _, tag in ipairs( tags ) do
             io.write( '|' .. format( template[tag] ))
         end
