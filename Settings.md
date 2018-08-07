@@ -10,7 +10,7 @@ Settings are saved in a file called `settings.otr`.
 
 The version of the settings file. It must be bumped each time a change (renamed keys, changed layout, etc.) is made to the structure of the settings file. The game uses this number to determine wether to replace the settings file on the user's system.
 
-The settings file is currently at version `5`.
+The settings file is currently at version `6`.
 
 ## General
 
@@ -27,27 +27,29 @@ The settings file is currently at version `5`.
 
 The controls table maps certain ingame actions to keyboard scancodes. It follows the same key-value layout as the rest of the settings.
 
-`["scancode"] = "action"`
+The key bindings are stored in separate layouts to allow for context-based controls.
+
+`["mode"]["scancode"] = "action"`
 
 The following actions are available:
 
-| Action                | Description                                           |
-| --------------------- | ----------------------------------------------------- |
-| action_stand          | Makes the character stand up.                         |
-| action_crouch         | Makes the character crouch down.                      |
-| action_prone          | Makes the character go prone.                         |
-| action_reload_weapon  | Makes the character reload their weapon.              |
-| next_weapon_mode      | Selects the next firing mode for the held weapon.     |
-| prev_weapon_mode      | Selects the previous firing mode for the held weapon. |
-| movement_mode         | Switches to the movement input mode.                  |
-| attack_mode           | Switches to the attack input mode.                    |
-| interaction_mode      | Switches to the interaction input mode.               |
-| next_character        | Selects the next character.                           |
-| prev_character        | Selects the previous character.                       |
-| end_turn              | Ends the turn.                                        |
-| open_inventory_screen | Opens the inventory screen.                           |
-| open_health_screen    | Opens the health screen.                              |
-| pan_camera_left       | Moves the camera left.                                |
-| pan_camera_right      | Moves the camera right.                               |
-| pan_camera_up         | Moves the camera up.                                  |
-| pan_camera_down       | Moves the camera down.                                |
+| Mode     | Action                | Description                                           |
+| -------- | --------------------- | ----------------------------------------------------- |
+| `combat` | action_stand          | Makes the character stand up.                         |
+| `combat` | action_crouch         | Makes the character crouch down.                      |
+| `combat` | action_prone          | Makes the character go prone.                         |
+| `combat` | action_reload_weapon  | Makes the character reload their weapon.              |
+| `combat` | next_weapon_mode      | Selects the next firing mode for the held weapon.     |
+| `combat` | prev_weapon_mode      | Selects the previous firing mode for the held weapon. |
+| `combat` | movement_mode         | Switches to the movement input mode.                  |
+| `combat` | attack_mode           | Switches to the attack input mode.                    |
+| `combat` | interaction_mode      | Switches to the interaction input mode.               |
+| `combat` | next_character        | Selects the next character.                           |
+| `combat` | prev_character        | Selects the previous character.                       |
+| `combat` | end_turn              | Ends the turn.                                        |
+| `combat` | open_inventory_screen | Opens the inventory screen.                           |
+| `combat` | open_health_screen    | Opens the health screen.                              |
+| `combat` | pan_camera_left       | Moves the camera left.                                |
+| `combat` | pan_camera_right      | Moves the camera right.                               |
+| `combat` | pan_camera_up         | Moves the camera up.                                  |
+| `combat` | pan_camera_down       | Moves the camera down.                                |
