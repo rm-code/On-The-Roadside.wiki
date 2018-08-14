@@ -10,7 +10,7 @@ Settings are saved in a file called `settings.otr`.
 
 The version of the settings file. It must be bumped each time a change (renamed keys, changed layout, etc.) is made to the structure of the settings file. The game uses this number to determine wether to replace the settings file on the user's system.
 
-The settings file is currently at version `10`.
+The settings file is currently at version `11`.
 
 ## General
 
@@ -61,5 +61,5 @@ The following actions are available:
 | `prefabeditor` | hide_worldobjects     | Hides the world object layer.                         |
 | `prefabeditor` | pan_camera_left       | Moves the camera left.                                |
 | `prefabeditor` | pan_camera_right      | Moves the camera right.                               |
-| `prefabeditor` | pan_camera_up         | Moves the camera up.                                  | 
+| `prefabeditor` | pan_camera_up         | Moves the camera up.                                  |
 | `prefabeditor` | pan_camera_down       | Moves the camera down.                                |
